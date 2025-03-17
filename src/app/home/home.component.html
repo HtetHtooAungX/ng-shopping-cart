@@ -1,0 +1,9 @@
+<app-navbar />
+<div class="container text-end my-3">
+  <button class="btn btn-link" routerLink="/cart-view">
+    <img src="/download.png" alt="img" width="50" height="50">
+    <span class="badge text-bg-success p-3">{{(cartItem$ |async)?.length}}</span>
+  </button>
+</div>
+
+<router-outlet></router-outlet>

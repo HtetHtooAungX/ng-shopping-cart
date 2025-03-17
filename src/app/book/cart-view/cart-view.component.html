@@ -1,0 +1,32 @@
+@if ((cartItem$ | async)) {
+  <div class="container mt-5">
+    <div class="row">
+      <div class="col">
+        <div class="card">
+          <table class="table table-striped">
+            <thead>
+            <tr>
+              <th>Id</th>
+              <th>Title</th>
+              <th>Price</th>
+              <th>Quantity</th>
+              <th>Action</th>
+            </tr>
+            </thead>
+            <tbody>
+              @for (cartItem of (cartItem$ | async); track cartItem.id) {
+                <tr>
+                  <td>{{cartItem.id}}</td>
+                  <td>{{cartItem.title}}</td>
+                  <td>{{cartItem.price}}</td>
+                  <td>{{cartItem.quantity}}</td>
+                  <td><button class="btn btn-primary">Update</button></td>
+                </tr>
+              }
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+}

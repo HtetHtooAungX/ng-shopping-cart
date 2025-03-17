@@ -1,0 +1,10 @@
+<div class="card mb-3" style="height: 500px">
+  <img [src]="book.imgUrl" height="400px" alt="img" class="card-img-top">
+  <div class="card-body">
+    <h4 class="card-title">{{book.title}}</h4>
+    <div class="d-flex justify-content-between">
+      <button class="btn btn-primary" [routerLink]="['books',book.id]">Details</button>
+      <button class="btn btn-success" (click)="addToCart(book)">Cart</button>
+    </div>
+  </div>
+</div>

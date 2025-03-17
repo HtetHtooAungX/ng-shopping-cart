@@ -1,0 +1,12 @@
+
+<!--{{books$ | async | json}}-->
+
+<div class="container mt-5">
+  <div class="row">
+    @for (book of bookSignal(); track book.id){
+      <div class="col-4">
+        <app-book-card [book]="book"></app-book-card>
+      </div>
+    }
+  </div>
+</div>
